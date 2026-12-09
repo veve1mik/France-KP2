@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Занятия и экскурсии</title>
+    <link rel="stylesheet" href="vendor/bootstrap-navbar.min.css">
+    <link rel="stylesheet" href="css/site.css">
+    <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<a id="top"></a>
+<nav id="menu" class="navbar navbar-expand-lg navbar-light" aria-label="Разделы сайта">
+    <a class="navbar-brand" href="index.html"><img src="images/home.jpg" width="40" alt="На главную"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+            aria-controls="siteNav" aria-expanded="false" aria-label="Открыть или закрыть меню">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="siteNav">
+        <div class="menu-rows">
+            <ul class="navbar-nav menu-row">
+                <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                <li class="nav-item"><a href="architecture.html" class="nav-link">Архитектура</a></li>
+                <li class="nav-item"><a href="culture.html" class="nav-link">Культура</a></li>
+                <li class="nav-item"><a href="language.html" class="nav-link">Язык</a></li>
+                <li class="nav-item"><a href="walk.html" class="nav-link">Прогулка</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Галерея</a></li>
+                <li class="nav-item"><a href="shop.html" aria-current="page" class="nav-link active">Услуги</a></li>
+                <li class="nav-item"><a href="order.html" class="nav-link">Заказ</a></li>
+                <li class="nav-item"><a href="student.html" class="nav-link">Студент и ОП</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<h1>Занятия и экскурсии</h1>
+<p>Выбери занятия по французскому языку или экскурсии по Парижу.</p>
+<p><a href="#catalog">Каталог</a> | <a href="order.html">Форма заказа</a></p>
+<h2 id="catalog">Каталог услуг</h2>
+<p id="status" role="status">Загрузка каталога…</p>
+<form action="https://www.bing.com/search" method="get" target="_blank" rel="noopener">
+    <input type="hidden" name="q" value="Франция — заказ услуг">
+    <input type="hidden" id="order-total" name="total_rub" value="0">
+
+    <div id="cards" class="catalog"></div>
+    <p id="total" aria-live="polite"></p>
+
+    <p>
+        <button id="submit-order" type="submit" disabled>Отправить заказ</button>
+        <button type="reset">Очистить</button>
+    </p>
+</form>
+<hr>
+<p><a href="#top">К началу страницы</a></p>
+<script src="js/read-data.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

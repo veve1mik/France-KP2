@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Форма заказа</title>
+    <link rel="stylesheet" href="vendor/bootstrap-navbar.min.css">
+    <link rel="stylesheet" href="css/site.css">
+    <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+<a id="top"></a>
+<nav id="menu" class="navbar navbar-expand-lg navbar-light" aria-label="Разделы сайта">
+    <a class="navbar-brand" href="index.html"><img src="images/home.jpg" width="40" alt="На главную"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+            aria-controls="siteNav" aria-expanded="false" aria-label="Открыть или закрыть меню">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="siteNav">
+        <div class="menu-rows">
+            <ul class="navbar-nav menu-row">
+                <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                <li class="nav-item"><a href="architecture.html" class="nav-link">Архитектура</a></li>
+                <li class="nav-item"><a href="culture.html" class="nav-link">Культура</a></li>
+                <li class="nav-item"><a href="language.html" class="nav-link">Язык</a></li>
+                <li class="nav-item"><a href="walk.html" class="nav-link">Прогулка</a></li>
+                <li class="nav-item"><a href="gallery.html" class="nav-link">Галерея</a></li>
+                <li class="nav-item"><a href="shop.html" class="nav-link">Услуги</a></li>
+                <li class="nav-item"><a href="order.html" aria-current="page" class="nav-link active">Заказ</a></li>
+                <li class="nav-item"><a href="student.html" class="nav-link">Студент и ОП</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<h1>Форма заказа</h1>
+<p><a href="shop.html">Вернуться в каталог</a></p>
+<p>Выберите услугу и заполните анкету.</p>
+<form action="https://www.bing.com/search" method="get" target="_blank" rel="noopener">
+    <input type="hidden" name="q" value="Франция — заявка на услугу">
+    <fieldset class="order-fields">
+        <legend>Услуга</legend>
+        <p><label for="service">Занятие или экскурсия</label><br>
+            <select id="service" name="service">
+                <option value="cours-prive">Французский один на один</option>
+                <option value="club-parole">Разговорный клуб A2–B1</option>
+                <option value="atelier-sons">Мастерская произношения</option>
+                <option value="delf-b2">Устная часть DELF B2</option>
+                <option value="cite-gothique">Готика острова Сите</option>
+                <option value="seine-photo">Фотопрогулка вдоль Сены</option>
+                <option value="musee-orsay">Импрессионисты в Орсе</option>
+                <option value="cafe-voyage">В кафе по-французски</option>
+            </select>
+        </p>
+        <p><label for="quantity">Количество</label>
+        <input id="quantity" name="quantity" type="number" value="1" min="1" max="20" required></p>
+        <p><label for="preferred-date">Желаемая дата</label>
+        <input id="preferred-date" name="preferred_date" type="date"></p>
+        <p>Удобное время</p>
+        <label><input type="radio" name="preferred_time" value="any" checked> Любое</label>
+        <label><input type="radio" name="preferred_time" value="morning"> Утро</label>
+        <label><input type="radio" name="preferred_time" value="afternoon"> День</label>
+    </fieldset>
+    <fieldset class="order-fields">
+        <legend>Дополнительно</legend>
+        <label><input type="checkbox" name="extras" value="materials"> Прислать материалы после занятия</label><br>
+        <label><input type="checkbox" name="extras" value="reminder"> Напомнить накануне</label><br>
+        <label><input type="checkbox" name="extras" value="french"> Провести на французском языке</label>
+        <p><label for="comment">Комментарий</label><br>
+        <textarea id="comment" name="comment" rows="3" cols="32"></textarea></p>
+    </fieldset>
+    <fieldset class="order-fields">
+        <legend>Данные заказа</legend>
+        <p><label for="customer-name">Ваше имя</label>
+        <input id="customer-name" name="customer_name" type="text" value="Гость" required></p>
+        <p><label for="demo-password">Кодовое слово</label>
+        <input id="demo-password" type="password" value="demo123" autocomplete="new-password"><br></p>
+    </fieldset>
+    <p>
+        <button type="submit">Отправить заказ</button>
+        <button type="reset">Сбросить анкету</button>
+    </p>
+</form>
+<hr>
+<p><a href="#top">К началу страницы</a></p>
+</body>
+</html>

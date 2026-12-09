@@ -1,0 +1,119 @@
+#menu {
+    background: #e4e8dc;
+    padding: 0 8px;
+}
+#menu .navbar-brand {
+    display: flex;
+    align-items: center;
+    margin: 0 10px 0 0;
+    padding: 8px 0;
+}
+#menu .menu-rows {
+    width: 100%;
+}
+#menu .menu-row {
+    margin: 0;
+}
+#menu .nav-link {
+    padding: 8px;
+    color: #0000ee;
+    text-decoration: underline;
+    overflow-wrap: anywhere;
+}
+#menu .nav-link:hover {
+    color: #d373ff;
+}
+#menu .nav-link.active {
+    background: #a44332;
+    color: white;
+    font-weight: bold;
+}
+@media (min-width: 992px) {
+    #menu .menu-row {
+        display: grid;
+        grid-template-columns: repeat(9, minmax(0, 1fr));
+    }
+}
+h2 {
+    color: #a44332;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.table-scroll {
+    overflow-x: auto;
+}
+form input, form select, form textarea {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+form td {
+    overflow-wrap: anywhere;
+}
+.catalog, #people {
+    display: grid;
+    gap: 10px;
+}
+.catalog {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+#people {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.catalog article, .box {
+    padding: 12px;
+    background: #efeadf;
+    overflow-wrap: anywhere;
+}
+.catalog h3, .box h3 {
+    margin-top: 0;
+}
+.catalog input {
+    width: 5em;
+}
+.profile {
+    width: 120px;
+}
+@media (max-width: 1000px) {
+    .catalog {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .intro, .layout-table {
+        max-width: 100%;
+    }
+}
+@media (max-width: 640px) {
+    .catalog, #people {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .intro, .intro tbody, .intro tr, .intro td,
+    .layout-table, .layout-table tbody, .layout-table tr, .layout-table td,
+    form table, form tbody, form tr, form td {
+        display: block;
+        box-sizing: border-box;
+        width: 100%;
+    }
+    form td {
+        padding: 4px 8px;
+    }
+    table:not(.intro):not(.layout-table) {
+        max-width: 100%;
+    }
+}
+
+.order-fields {
+    box-sizing: border-box;
+    min-width: 0;
+    max-width: 42rem;
+    margin-bottom: 12px;
+    background: #efeadf;
+}
+.service-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+

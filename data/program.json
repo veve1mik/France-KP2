@@ -1,0 +1,33 @@
+{
+  "title": "Мировая экономика",
+  "university": "НИУ ВШЭ, Москва",
+  "faculty": "Факультет мировой экономики и мировой политики",
+  "degree": "Бакалавриат · 4 года · очно",
+  "area": "38.03.01 Экономика",
+  "description": "На программе изучают, как международная торговля, финансы и институты связывают экономики разных стран. Экономические дисциплины сочетаются с изучением иностранных языков. Одна из страновых специализаций — Франция: её экономика, политика, история и культура.",
+  "url": "https://www.hse.ru/ba/we/",
+  "office": "https://www.hse.ru/ba/we/office",
+  "student": {
+    "name": "Зубцов Михаил Андреевич",
+    "email": "mazubtsov@edu.hse.ru",
+    "photo": "images/student.png",
+    "kr1": "https://veve1mik.github.io/France/",
+    "kr2": "./index.html"
+  },
+  "staff": [
+    {
+      "role": "Академический руководитель",
+      "name": "Щербакова Алина Вячеславовна",
+      "email": "ashcherbakova@hse.ru",
+      "photo": "images/shcherbakova.jpg",
+      "url": "https://www.hse.ru/staff/ashcherbakova"
+    },
+    {
+      "role": "Менеджер образовательной программы",
+      "name": "Заяц Елена Игоревна",
+      "email": "ezayats@hse.ru",
+      "photo": "images/zayats.jpg",
+      "url": "https://www.hse.ru/staff/ezayats"
+    }
+  ]
+}

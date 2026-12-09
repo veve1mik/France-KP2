@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея</title>
+    <link rel="stylesheet" href="vendor/bootstrap-navbar.min.css">
+    <link rel="stylesheet" href="css/site.css">
+    <script defer src="vendor/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+
+<a id="top"></a>
+<nav id="menu" class="navbar navbar-expand-lg navbar-light" aria-label="Разделы сайта">
+    <a class="navbar-brand" href="index.html"><img src="images/home.jpg" width="40" alt="На главную"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav"
+            aria-controls="siteNav" aria-expanded="false" aria-label="Открыть или закрыть меню">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="siteNav">
+        <div class="menu-rows">
+            <ul class="navbar-nav menu-row">
+                <li class="nav-item"><a href="index.html" class="nav-link">Главная</a></li>
+                <li class="nav-item"><a href="architecture.html" class="nav-link">Архитектура</a></li>
+                <li class="nav-item"><a href="culture.html" class="nav-link">Культура</a></li>
+                <li class="nav-item"><a href="language.html" class="nav-link">Язык</a></li>
+                <li class="nav-item"><a href="walk.html" class="nav-link">Прогулка</a></li>
+                <li class="nav-item"><a href="gallery.html" aria-current="page" class="nav-link active">Галерея</a></li>
+                <li class="nav-item"><a href="shop.html" class="nav-link">Услуги</a></li>
+                <li class="nav-item"><a href="order.html" class="nav-link">Заказ</a></li>
+                <li class="nav-item"><a href="student.html" class="nav-link">Студент и ОП</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<h1>Галерея</h1>
+<p>Фотографический альбом: конструкция, свет и перспектива.</p>
+<p><a href="#album">Альбом</a> | <a href="#detail">Открытка крупным планом</a></p>
+
+<h2 id="album">Три городских впечатления</h2>
+<table class="layout-table" width="100%" border="0" cellspacing="10" cellpadding="12">
+    <tr>
+        <td width="33%" align="center" valign="top" bgcolor="#efeadf">
+            <a href="photo_evening.html" target="_blank"><img src="images/eiffel_evening.jpg" width="100" border="0" alt="Эйфелева башня над Сеной в вечернем свете"></a>
+            <p>Эйфелева башня над Сеной в вечернем свете<br></p>
+        </td>
+        <td width="33%" align="center" valign="top" bgcolor="#efeadf">
+            <a href="photo_day.html" target="_blank"><img src="images/eiffel_day.jpg" width="100" border="0" alt="Эйфелева башня со стороны Трокадеро"></a>
+            <p>Эйфелева башня со стороны Трокадеро<br></p>
+        </td>
+        <td width="33%" align="center" valign="top" bgcolor="#efeadf">
+            <a href="photo_bridge.html" target="_blank"><img src="images/bridge.jpg" width="100" border="0" alt="Мост Александра III и вечерние фонари"></a>
+            <p>Мост Александра III и вечерние фонари<br></p>
+        </td>
+    </tr>
+</table>
+
+<h2 id="detail">Открытка крупным планом</h2>
+<table class="layout-table" border="0" cellspacing="0" cellpadding="10">
+    <tr>
+        <td valign="top">
+            <a href="photo_bridge.html" target="_blank"><img src="images/bridge.jpg" width="100" border="0" alt="Миниатюра моста Александра III"></a>
+        </td>
+        <td valign="top">
+            <p>Миниатюра.</p>
+            <p>В сумерках легче заметить роль освещения. Фонари выделяют ритм моста, а силуэты скульптур связывают передний план с панорамой города.</p>
+        </td>
+    </tr>
+</table>
+
+<hr color="#e4e8dc" size="2">
+<p><a href="#top">К началу страницы</a></p>
+</body>
+</html>
